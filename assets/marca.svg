@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="44 50 112 104" role="img" aria-label="Casa de Repouso Bom Jesus">
+  <g>
+    <!-- calcas -->
+    <path d="M78 116 h20 v22 h-20z" fill="#1E4E57"/>
+    <path d="M102 116 h20 v22 h-20z" fill="#1E4E57"/>
+    <!-- senhora -->
+    <path d="M100 91 q2-6 12-7 h4 q11 1 13 9 l3 30 q0 4-4 4 h-24 z" fill="#3ABA98"/>
+    <path d="M110 84 l4 8 l4-8" fill="none" stroke="#2E9C80" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M128 95 l3 28" stroke="#2E9C80" stroke-width="1.2"/>
+    <rect x="110" y="76" width="8" height="9" rx="3" fill="#E4B49A"/>
+    <circle cx="114" cy="70" r="9" fill="#E4B49A"/>
+    <path d="M104.6 70 q0-11 9.4-11 q9.4 0 9.4 11 q-2-6-9.4-6.6 q-7.4 .6-9.4 6.6z" fill="#C9CDCF"/>
+    <circle cx="114" cy="57.5" r="3.6" fill="#C9CDCF"/>
+    <g fill="none" stroke="#1E4E57" stroke-width=".9"><circle cx="110.6" cy="70.6" r="2.4"/><circle cx="117.4" cy="70.6" r="2.4"/><path d="M113 70.6h2"/></g>
+    <!-- senhor -->
+    <path d="M70 93 q2-9 14-10 h6 q12 1 14 10 l-1 31 q0 3-3 3 h-26 q-3 0-3-3 z" fill="#96817B"/>
+    <path d="M82 84 l5 10 l5-10" fill="none" stroke="#7E6964" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M73 96 l-2 24" stroke="#7E6964" stroke-width="1.2"/>
+    <rect x="83" y="74" width="8" height="10" rx="3" fill="#E4B49A"/>
+    <circle cx="87" cy="67" r="9.6" fill="#E4B49A"/>
+    <path d="M77.6 66 q-.6-4 2-6 v6z M96.4 66 q.6-4-2-6 v6z" fill="#C9CDCF"/>
+    <path d="M80 72 q7 10 14 0 q-2 6-7 6.4 q-5-.4-7-6.4z" fill="#C9CDCF"/>
+    <g fill="none" stroke="#1E4E57" stroke-width=".9"><circle cx="83.4" cy="67.4" r="2.5"/><circle cx="90.6" cy="67.4" r="2.5"/><path d="M85.9 67.4h2.2"/></g>
+  </g><path d="M99 150 C92 150 70 147 60 138 C54 132 52 124 50 114 C49 109 48 101 49 96 C50 92 54 92 55 96 L58 112 C58 106 57 99 58 95 C59 91 63 91 64 95 L66 113 C68 118 72 122 78 125 C83 127 88 125 92 120 C94 117 98 117 99 121 Z" fill="#fff" stroke="#9AA5A8" stroke-width="1.8" stroke-linejoin="round"/><path d="M101 150 C108 150 130 147 140 138 C146 132 148 124 150 114 C151 109 152 101 151 96 C150 92 146 92 145 96 L142 112 C142 106 143 99 142 95 C141 91 137 91 136 95 L134 113 C132 118 128 122 122 125 C117 127 112 125 108 120 C106 117 102 117 101 121 Z" fill="#fff" stroke="#9AA5A8" stroke-width="1.8" stroke-linejoin="round"/><path d="M100 122 V150" stroke="#9AA5A8" stroke-width="1.6"/></svg>
